@@ -1,0 +1,1 @@
+For this summer, I will be working on Spelling Corrector for Tigrigna. Tigrigna is a language used by more than 10 million people; mainly in Tigray and Eritrea.
